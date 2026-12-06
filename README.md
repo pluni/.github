@@ -1,6 +1,6 @@
 # pluni/.github
 
-This repository holds the public organisation profile of [pluni](https://github.com/pluni). The
+This repository holds the public organisation profile of [Pluni](https://github.com/pluni). The
 profile page itself is [profile/README.md](profile/README.md). All other repositories of the
 organisation are private, so the profile links only to [pluni.net](https://pluni.net).
 

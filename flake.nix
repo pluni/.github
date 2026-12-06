@@ -1,5 +1,5 @@
 {
-  description = "pluni profile development shell";
+  description = "Pluni profile development shell";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 

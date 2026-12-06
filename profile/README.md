@@ -1,21 +1,30 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../darkModeLogo.png">
-  <img alt="Pluni" src="../lightModeLogo.png" width="230">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pluni/.github/main/external/brand/logo/svg/pluni-logo-horizontal-light.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pluni/.github/main/external/brand/logo/svg/pluni-logo-horizontal-dark.svg">
+    <img src="https://raw.githubusercontent.com/pluni/.github/main/external/brand/logo/svg/pluni-logo-horizontal-dark.svg" width="320" alt="Pluni">
+  </picture>
+</p>
 
-Dein akademisches Cockpit für Studium, Module, Noten und Mensa.
+<p align="center">
+  <a href="https://pluni.net"><strong>pluni.net</strong></a>
+</p>
 
-Den aktuellen Stand könnt ihr immer hier sehen: **https://pluni.net**
+## What Pluni is
 
-## Wichtige Hinweise für die Entwicklung
+Pluni is a workspace for students. It brings modules, exercise sheets and the conditions for exam
+admission, exams and grades, deadlines and canteen menus together in one place. It is built for
+students of the University of Stuttgart first, and it is available in German and English.
 
-#### [Conventional Commits](https://www.conventionalcommits.org/de/v1.0.0/)
+## What it covers
 
-Der komplette Code liegt in einem Monorepo: **[pluni/app](https://github.com/pluni/app)** (`api/`, `frontend/`, `mensa-scraper/`, `infra/`). Die früheren getrennten Repos (`app-api`, `app-frontend`, `infra`) sind archiviert.
+- Modules and their requirements
+- Exercise sheets and exam admission conditions
+- Exams and grades
+- Deadlines
+- Canteen menus
 
-Arbeitet standardmäßig immer auf dem `development`-Branch, wenn ihr Änderungen vornehmt, damit wir immer einen stabilen und funktionsfähigen Stand auf dem `main`-Branch haben. Wenn eure Änderungen auf dem `development`-Branch gut genug funktionieren und ihr keine Bugs gefunden habt, könnt ihr den `development`-Branch in den `main`-Branch mergen, um die nächste stabile Version zu veröffentlichen.
+## Source code
 
-| Branch | Frontend | API | API-Docs |
-|---|---|---|---|
-| `development` | https://dev.pluni.net | https://dev-api.pluni.net | https://dev-docs.pluni.net |
-| `main` | https://pluni.net | https://api.pluni.net | https://docs.pluni.net |
+The code is private and maintained by the Pluni team. The current state of the app is at
+[pluni.net](https://pluni.net).

@@ -1,0 +1,16 @@
+apiVersion: vendir.k14s.io/v1alpha1
+kind: Config
+directories:
+  # Public repository: only the brand files the profile shows, never the manifest (it lists the whole
+  # private release) and never the handbook (handbook CODE-8). Renovate raises the tag.
+  - path: external/brand
+    contents:
+      - path: .
+        git:
+          url: https://github.com/pluni/brand.git
+          ref: v1.0.0
+        includePaths:
+          - dist/logo/svg/pluni-logo-horizontal-light.svg
+          - dist/logo/svg/pluni-logo-horizontal-dark.svg
+        legalPaths: []
+        newRootPath: dist

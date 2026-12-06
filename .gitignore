@@ -13,3 +13,7 @@ desktop.ini
 *.swp
 *.swo
 *~
+
+# Nix / direnv
+.direnv/
+result

@@ -39,7 +39,7 @@ scripts/check    # does every file the profile links exist?
 ```
 
 Add a further file to `includePaths` only after explicit approval. Never edit the logo files by
-hand: in their names, `light` and `dark` describe the artwork colour, so `-dark` is for light
-backgrounds.
+hand: in their names (brand 2.0.0), `on-light` and `on-dark` name the background the logo sits
+on, so `-color-on-light` is for light backgrounds.
 
 Brand rights remain with Pluni; this repository grants no open licence for the logos.

@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pluni/.github/main/external/brand/logo/svg/pluni-logo-horizontal-light.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pluni/.github/main/external/brand/logo/svg/pluni-logo-horizontal-dark.svg">
-    <img src="https://raw.githubusercontent.com/pluni/.github/main/external/brand/logo/svg/pluni-logo-horizontal-dark.svg" width="320" alt="Pluni">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pluni/.github/main/external/brand/logo/svg/pluni-logo-horizontal-color-on-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pluni/.github/main/external/brand/logo/svg/pluni-logo-horizontal-color-on-light.svg">
+    <img src="https://raw.githubusercontent.com/pluni/.github/main/external/brand/logo/svg/pluni-logo-horizontal-color-on-light.svg" width="320" alt="Pluni">
   </picture>
 </p>
 

@@ -2,10 +2,11 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: 'Merge pull request #1: build the brand as a release...'
-      sha: 1000db5d31e855dd70457135ebc87b1a246911e8
+      commitTitle: 'feat(brand)!: move the brand onto brand-base 0.2.0 and release
+        2.0.0 (#12)...'
+      sha: 4528312adb2e110f476af0a5b7750a691653742d
       tags:
-      - v1.0.0
+      - v2.0.0
     path: .
   path: external/brand
 kind: LockConfig

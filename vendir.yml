@@ -8,9 +8,9 @@ directories:
       - path: .
         git:
           url: https://github.com/pluni/brand.git
-          ref: v1.0.0
+          ref: v2.0.0
         includePaths:
-          - dist/logo/svg/pluni-logo-horizontal-light.svg
-          - dist/logo/svg/pluni-logo-horizontal-dark.svg
+          - dist/logo/svg/pluni-logo-horizontal-color-on-dark.svg
+          - dist/logo/svg/pluni-logo-horizontal-color-on-light.svg
         legalPaths: []
         newRootPath: dist

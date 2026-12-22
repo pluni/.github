@@ -1,5 +1,5 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>pluni/handbook//dist/kit/renovate-preset/default#v2.3.0"],
+  "extends": ["github>pluni/handbook//dist/kit/renovate-preset/default#v3.0.0"],
   "fetchChangeLogs": "off"
 }

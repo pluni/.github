@@ -2,11 +2,11 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: 'feat(brand)!: move the brand onto brand-base 0.2.0 and release
-        2.0.0 (#12)...'
-      sha: 4528312adb2e110f476af0a5b7750a691653742d
+      commitTitle: 'build: brand-base 0.3.0 and pluni/handbook 2.3.0, release 2.0.1
+        (#15)...'
+      sha: 1f90f13f2d1b81efdbe5f923bbaac8d6f2010c1d
       tags:
-      - v2.0.0
+      - v2.0.1
     path: .
   path: external/brand
 kind: LockConfig
